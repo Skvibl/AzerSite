@@ -39,28 +39,15 @@ footer {
     border: 2px solid #7fc1ff;
 }
 
-section,
 article,
 aside {
     background-color: #f9f7ff;
     border: 2px solid #9779ec;
 }
 
-    section::before,
     article::before,
     aside::before {
         color: #9779ec;
-    }
-
-h1 {
-    font-size: 18px;
-    background-color: #ffffff;
-    border: 2px solid #ff994f;
-}
-
-    h1::before {
-        content: "h1";
-        color: #ff994f;
     }
 
 p {
@@ -73,6 +60,20 @@ p {
         content: "p";
     }
 
+header {
+    padding-top: 5px;
+}
+
+h1 {
+    font-size: 47px;
+    line-height: 60px;
+    padding: 0;
+}
+
+a {
+    padding: 0;
+}
+
 nav {
     text-align: right;
     padding: 1px;
@@ -80,8 +81,40 @@ nav {
     font-size: 20px;
 }
 
-a {
+.a-header {
     padding: 7px;
+}
+
+.a-resume {
+    font-size: 17px;
+    font-family: Arial;
+    font-weight: 400;
+    color: white;
+    background-color: red;
+    border-radius: 2px;
+    width: 180px;
+    text-align: center;
+    padding: 9px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 300px 50px;
+    padding-left: 100px;
+    padding-top: 120px;
+    align-items: center;
+}
+
+.item {
+    align-self: start;
+    padding-top: 30px;
+}
+
+.photo {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
 }
 
 * {
@@ -119,10 +152,6 @@ main::before {
 
 footer::before {
     content: "footer";
-}
-
-section::before {
-    content: "section";
 }
 
 article::before {
