@@ -15,7 +15,8 @@
 html,
 body {
     margin: 0;
-    font-family: "Montserrat", "Arial", sans-serif;
+    font-family: "Arial";
+    font-weight: 600;
     font-size: 14px;
     line-height: 20px;
 }
@@ -27,20 +28,17 @@ body {
 
     html::before,
     body::before,
-    header::before,
     footer::before,
     main::before {
         color: #7fc1ff;
     }
 
 main,
-header,
 footer {
     background-color: #f3faff;
     border: 2px solid #7fc1ff;
 }
 
-nav,
 section,
 article,
 aside {
@@ -48,7 +46,6 @@ aside {
     border: 2px solid #9779ec;
 }
 
-    nav::before,
     section::before,
     article::before,
     aside::before {
@@ -75,6 +72,17 @@ p {
         color: #f36dff;
         content: "p";
     }
+
+nav {
+    text-align: right;
+    padding: 1px;
+    margin: 0px;
+    font-size: 20px;
+}
+
+a {
+    padding: 7px;
+}
 
 * {
     position: relative;
@@ -109,10 +117,6 @@ main::before {
     content: "main";
 }
 
-header::before {
-    content: "header";
-}
-
 footer::before {
     content: "footer";
 }
@@ -127,8 +131,4 @@ article::before {
 
 aside::before {
     content: "aside";
-}
-
-nav::before {
-    content: "nav";
 }
