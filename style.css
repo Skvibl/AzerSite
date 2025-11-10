@@ -1,18 +1,3 @@
-@font-face {
-    font-weight: 400;
-    font-family: "Montserrat";
-    font-style: normal;
-    src: url("fonts/Montserrat-Regular.woff") format("woff");
-}
-
-@font-face {
-    font-weight: 700;
-    font-family: "Montserrat";
-    font-style: normal;
-    src: url("fonts/Montserrat-Bold.woff") format("woff");
-}
-
-html,
 body {
     margin: 0;
     font-family: "Arial";
@@ -20,45 +5,6 @@ body {
     font-size: 14px;
     line-height: 20px;
 }
-
-body {
-    min-width: 430px;
-    border: 2px dashed #c7e4ff;
-}
-
-    html::before,
-    body::before,
-    footer::before,
-    main::before {
-        color: #7fc1ff;
-    }
-
-main,
-footer {
-    background-color: #f3faff;
-    border: 2px solid #7fc1ff;
-}
-
-article,
-aside {
-    background-color: #f9f7ff;
-    border: 2px solid #9779ec;
-}
-
-    article::before,
-    aside::before {
-        color: #9779ec;
-    }
-
-p {
-    background-color: #ffffff;
-    border: 2px solid #f36dff;
-}
-
-    p::before {
-        color: #f36dff;
-        content: "p";
-    }
 
 header {
     padding-top: 5px;
@@ -76,32 +22,38 @@ a {
 
 nav {
     text-align: right;
-    padding: 1px;
-    margin: 0px;
+    margin-top: 1em;
+    margin-right: 2em;
     font-size: 20px;
 }
 
+p {
+    font-weight: 400;
+}
+
 .a-header {
-    padding: 7px;
+    padding: 0.5em;
 }
 
 .a-resume {
-    font-size: 17px;
+    font-size: 1.2em;
     font-family: Arial;
-    font-weight: 400;
+    font-weight: 600;
     color: white;
     background-color: red;
     border-radius: 2px;
     width: 180px;
     text-align: center;
     padding: 9px;
+    margin-top: 50px;
 }
 
 .container {
     display: grid;
     grid-template-columns: 60% 40%;
     grid-template-rows: 300px 50px;
-    padding-left: 100px;
+    padding-left: 15%;
+    padding-right: 15%;
     padding-top: 120px;
     align-items: center;
 }
@@ -117,47 +69,48 @@ nav {
     height: 300px;
 }
 
-* {
-    position: relative;
-    padding: 25px 25px 20px;
-    margin: 0;
-    border-radius: 4px;
+.block-posts {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    padding: 0px;
+    padding-left: 15%;
+    padding-right: 15%;
+    margin-top: 70px;
+    margin-right: 0%;
+    background-color: rgb(235, 255, 255);
 }
 
-    *:not(:last-child) {
-        margin-bottom: 20px;
-    }
-
-    *::before {
-        position: absolute;
-        top: 8px;
-        left: 10px;
-        font-weight: 700;
-        font-size: 11px;
-        line-height: 10px;
-        letter-spacing: 0.04em;
-    }
-
-html::before {
-    content: "html";
+.item-posts {
+    font-size: 1.2em;
 }
 
-body::before {
-    content: "body";
+.item-all {
+    color: rgb(1, 150, 255);
 }
 
-main::before {
-    content: "main";
+.posts {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 2%;
+    padding-bottom: 2.5em;
+    padding-left: 15%;
+    padding-right: 15%;
+    margin-top: 0px;
+    margin-right: 0%;
+    background-color: rgb(235, 255, 255);
 }
 
-footer::before {
-    content: "footer";
+.post {
+    padding: 4%;
+    width: 40%;
+    border-radius: 3px;
+    background-color: white;
 }
 
-article::before {
-    content: "article";
-}
-
-aside::before {
-    content: "aside";
+.p-post {
+    font-size: 2em;
+    font-weight: 600;
+    line-height: 1em;
 }
