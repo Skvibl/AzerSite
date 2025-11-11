@@ -45,8 +45,6 @@ footer {
     display: grid;
     grid-template-columns: 60% 40%;
     grid-template-rows: 25em 5em;
-    padding-left: 15%;
-    padding-right: 15%;
     padding-top: 8em;
     align-items: center;
 }
@@ -80,8 +78,6 @@ footer {
     flex-flow: row wrap;
     justify-content: space-between;
     padding: 0px;
-    padding-left: 15%;
-    padding-right: 15%;
     margin-top: 5em;
     margin-right: 0%;
     background-color: rgb(235, 255, 255);
@@ -104,8 +100,6 @@ footer {
     justify-content: space-between;
     gap: 2%;
     padding-bottom: 2.5em;
-    padding-left: 15%;
-    padding-right: 15%;
     margin-top: 0;
     margin-right: 0;
     background-color: rgb(235, 255, 255);
@@ -132,8 +126,6 @@ footer {
     display: flex;
     flex-flow: column wrap;
     justify-content: left;
-    padding-left: 15%;
-    padding-right: 15%;
 }
 
 .item-works-title {
@@ -191,4 +183,9 @@ footer {
     width: 30px;
     height: 30px;
     margin-bottom: 10px;
+}
+
+.block__padding {
+    padding-left: 15%;
+    padding-right: 15%;
 }
