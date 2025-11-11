@@ -2,12 +2,18 @@ body {
     margin: 0;
     font-family: "Arial";
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.9em;
     line-height: 20px;
 }
 
 header {
     padding-top: 5px;
+}
+
+footer {
+    font-size: 1em;
+    margin-top: 200px;
+    margin-bottom: 50px;
 }
 
 h1 {
@@ -29,6 +35,21 @@ nav {
 
 p {
     font-weight: 400;
+}
+
+span {
+    font-size: 1.1em;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+aside {
+    padding: 0;
+    margin: 0;
+}
+
+.span-left {
+    padding-left: 0;
 }
 
 .a-header {
@@ -82,10 +103,13 @@ p {
 }
 
 .item-posts {
-    font-size: 1.2em;
+    align-self: center;
+    font-size: 1.3em;
 }
 
 .item-all {
+    align-self: center;
+    font-size: 1em;
     color: rgb(1, 150, 255);
 }
 
@@ -113,4 +137,73 @@ p {
     font-size: 2em;
     font-weight: 600;
     line-height: 1em;
+}
+
+.works {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: left;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.item-works-p {
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+.card-works {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+    gap: 3%;
+    border-bottom: 1px solid rgb(217, 217, 217);
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.item-card-works {
+    width: 300px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.item-works-aside {
+    padding-left: 1em;
+}
+
+.item-works-span {
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+    border-radius: 1em;
+    background-color: rgb(28, 18, 84);
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    margin-right: 20px;
+}
+
+.item-works-pp {
+    font-size: 1.3em;
+    color: rgb(124, 127, 148);
+}
+
+.footer {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+.footer-image {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 35%;
+    justify-content: center;
+}
+
+.item-footer {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 10px;
 }
