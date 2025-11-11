@@ -1,36 +1,13 @@
 body {
-    margin: 0;
     font-family: "Arial";
     font-weight: 600;
     font-size: 0.9em;
-    line-height: 20px;
-}
-
-header {
-    padding-top: 5px;
-}
-
-footer {
-    font-size: 1em;
-    margin-top: 200px;
-    margin-bottom: 50px;
+    line-height: 1.3em;
 }
 
 h1 {
-    font-size: 47px;
-    line-height: 60px;
-    padding: 0;
-}
-
-a {
-    padding: 0;
-}
-
-nav {
-    text-align: right;
-    margin-top: 1em;
-    margin-right: 2em;
-    font-size: 20px;
+    font-size: 3.3em;
+    line-height: 1.5em;
 }
 
 p {
@@ -48,15 +25,44 @@ aside {
     margin: 0;
 }
 
-.span-left {
-    padding-left: 0;
+footer {
+    font-size: 1em;
+    margin-top: 100px;
+    margin-bottom: 50px;
 }
 
-.a-header {
-    padding: 0.5em;
+.container-nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: right;
+    gap: 3%;
+    margin-top: 1.3em;
+    margin-right: 3em;
+    font-size: 1.5em;
 }
 
-.a-resume {
+.container-resume {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 25em 5em;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 8em;
+    align-items: center;
+}
+
+.item-resume-h1 {
+    align-self: start;
+    padding-top: 0.5em;
+}
+
+.item-resume-photo {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+}
+
+.item-resume-a {
     font-size: 1.2em;
     font-family: Arial;
     font-weight: 600;
@@ -69,51 +75,30 @@ aside {
     margin-top: 50px;
 }
 
-.container {
-    display: grid;
-    grid-template-columns: 60% 40%;
-    grid-template-rows: 300px 50px;
-    padding-left: 15%;
-    padding-right: 15%;
-    padding-top: 120px;
-    align-items: center;
-}
-
-.item {
-    align-self: start;
-    padding-top: 30px;
-}
-
-.photo {
-    border-radius: 50%;
-    width: 300px;
-    height: 300px;
-}
-
-.block-posts {
+.container-lenta {
     display: flex;
     flex-flow: row wrap;
     justify-content: space-between;
     padding: 0px;
     padding-left: 15%;
     padding-right: 15%;
-    margin-top: 70px;
+    margin-top: 5em;
     margin-right: 0%;
     background-color: rgb(235, 255, 255);
 }
 
-.item-posts {
+.item-lenta-title {
     align-self: center;
     font-size: 1.3em;
 }
 
-.item-all {
+.item-lenta-all {
     align-self: center;
     font-size: 1em;
     color: rgb(1, 150, 255);
 }
 
-.posts {
+.container-posts {
     display: flex;
     flex-flow: row wrap;
     justify-content: space-between;
@@ -121,25 +106,29 @@ aside {
     padding-bottom: 2.5em;
     padding-left: 15%;
     padding-right: 15%;
-    margin-top: 0px;
-    margin-right: 0%;
+    margin-top: 0;
+    margin-right: 0;
     background-color: rgb(235, 255, 255);
 }
 
-.post {
+.item-posts-block {
     padding: 4%;
     width: 40%;
     border-radius: 3px;
     background-color: white;
 }
 
-.p-post {
+.item-posts-p {
     font-size: 2em;
     font-weight: 600;
     line-height: 1em;
 }
 
-.works {
+.item-posts-span {
+    padding-left: 0;
+}
+
+.container-works {
     display: flex;
     flex-flow: column wrap;
     justify-content: left;
@@ -147,12 +136,12 @@ aside {
     padding-right: 15%;
 }
 
-.item-works-p {
+.item-works-title {
     font-size: 1.8em;
     font-weight: 600;
 }
 
-.card-works {
+.item-works-container {
     display: flex;
     flex-flow: row nowrap;
     justify-content: start;
@@ -163,17 +152,18 @@ aside {
     padding-top: 20px;
 }
 
-.item-card-works {
+.item-works-container-img {
     width: 300px;
     height: 200px;
     border-radius: 5px;
 }
 
-.item-works-aside {
-    padding-left: 1em;
+.item-works-container-p {
+    font-size: 1.3em;
+    color: rgb(124, 127, 148);
 }
 
-.item-works-span {
+.item-works-container-span {
     color: white;
     font-size: 1em;
     font-weight: 600;
@@ -184,25 +174,20 @@ aside {
     margin-right: 20px;
 }
 
-.item-works-pp {
-    font-size: 1.3em;
-    color: rgb(124, 127, 148);
-}
-
-.footer {
+.container-footer {
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
 }
 
-.footer-image {
+.item-footer-container-method {
     display: flex;
     flex-flow: row nowrap;
     gap: 35%;
     justify-content: center;
 }
 
-.item-footer {
+.item-footer-container-image {
     width: 30px;
     height: 30px;
     margin-bottom: 10px;
