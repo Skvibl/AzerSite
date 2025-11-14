@@ -15,38 +15,34 @@
 
 <body>
     <header>
-        <nav class="navigation">
-            <a>Works</a>
-            <a>Blog</a>
-            <a>Contact</a>
+        <nav class="navigation ">
+            <a><img class="navigation__burger" src="./image/menu.svg"/></a>
         </nav>
     </header>
 
     <main>
-        <section class="resume">
+        <section class="resume container">
+            <img class="resume__photo" src="photo.jpg" alt="Моё фото" />
             <h1 class="resume__title">Hi, I am Nazir, <br>Creative Alcoholik</h1>
-            <img class="resume__photo" src="photo.jpg" alt="Моё фото"/>
-            <a  class="resume__link" href="./photo.jpg" download>Download Resume</a>
+            <p class="resume__text">I'm a great website builder, I have lots of recommendations, and I'm generally handsome. Please hire me.</p>
+            <a class="resume__link" href="./photo.jpg" download>Download Resume</a>
         </section>
-        <section>
-            <div class="post">
-                <p class="post__title">Recent posts</p>
-                <p class="post__all">View all</p>
-            </div>
+        <section class="post container">
+            <p class="post__title">Recent posts</p>
             <div class="post__container">
                 <div class="post__container-list">
                     <p class="post__container-text">Making moonshine from scratch</p>
-                    <p><span class="post__container-date">12 Feb 2020</span> | <span class="post__container-date">Design, Pattern</span></p>
+                    <p><span class="post__container-date">12 Feb 2020</span> | <span class="post__container-type">Design, Pattern</span></p>
                     <p>Moonshine is a strong alcoholic drink made at home by distilling an alcohol-containing mass (mash) through homemade or factory-made stills, obtained as a result of fermentation of a sugar analogue, saccharified grains, vegetables, fruits or other products containing sugar and saccharified starchy substances.</p>
                 </div>
                 <div class="post__container-list">
                     <p class="post__container-text">Creating yellow puddles behind garages</p>
-                    <p><span class="post__container-date">12 Feb 2020</span> | <span class="post__container-date">Figma, Icon Design</span></p>
+                    <p><span class="post__container-date">12 Feb 2020</span> | <span class="post__container-type">Figma, Icon Design</span></p>
                     <p>Alcohol increases urine output and increases bladder tone. This occurs because alcohol disrupts the production of the hormone vasopressin. Vasopressin regulates fluid balance by increasing the absorption of water from food.</p>
                 </div>
             </div>
         </section>
-        <section class="works">
+        <section class="works container">
             <p class="works__title">Featured works</p>
             <div class="works__container">
                 <div>
@@ -58,6 +54,7 @@
                     <p>Beer is a low-alcohol beverage produced by the alcoholic fermentation of malt wort (usually barley) using brewer's yeast, and the addition of hops for flavor and aroma. Depending on the recipe and additives, there are many different types of beer. According to Russian law, beer consists of malt, hops, and water, while the content of other ingredients (such as sugar) must not exceed 2%.</p>
                 </div>
             </div>
+            <!--
             <div class="works__container">
                 <div>
                     <img class="works__container-image" src="image/calvados.jpg"/>
@@ -77,18 +74,18 @@
                     <p class="works__container-text"><span class="works__container-date">2018</span>Red and White</p>
                     <p>Vodka is a strong alcoholic drink, a colorless water-alcohol solution obtained by mixing rectified ethyl alcohol with prepared water. To achieve a neutral taste and aroma, the drink undergoes multiple distillations and filtration (often using activated carbon).</p>
                 </div>
-            </div>
+            </div>-->
         </section>
     </main>
 
-    <footer class="footer">
+    <footer class="footer container">
         <div>
             <img class="footer__image" src="image/facebook.png"/>
             <img class="footer__image" src="image/instagram.png"/>
             <img class="footer__image" src="image/twitter.png"/>
             <img class="footer__image" src="image/in.png"/>
         </div>
-        <p>Copyright &#9400;2020 All right reserved</p>
+        <p class="footer__text">Copyright &#9400;2020 All right reserved</p>
     </footer>
 </body>
 </html>

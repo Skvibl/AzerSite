@@ -1,46 +1,53 @@
 /*---------------------------База---------------------------*/
 body {
     font-family: "Heebo", sans-serif;
-    font-weight: 600;
-    font-size: 1.1em;
+    font-style: normal;
 }
 
-p {
-    font-weight: 400;
+.container {
+    margin: 0 auto;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 /*--------------------------Навигация--------------------------*/
 .navigation {
     display: flex;
-    flex-flow: row wrap;
+    flex-flow: row nowrap;
     justify-content: right;
-    gap: 3%;
-    margin-top: 1.3em;
-    margin-right: 3em;
-    font-size: 1.5em;
+    height: 50px;
+}
+
+.navigation__burger {
+    padding-top: 20px;
+    width: 30px;
+    height: 18px;
 }
 /*-------------------------Приветствие-------------------------*/
 .resume {
-    display: grid;
-    grid-template-columns: 60% 40%;
-    grid-template-rows: 25em 5em;
-    padding-top: 8em;
-    align-items: center;
-    padding-left: 15%;
-    padding-right: 15%;
-}
-
-.resume__title {
-    font-size: 3.3em;
-    line-height: 1.5em;
-    align-self: start;
-    padding-top: 0.5em;
+    text-align: center;
+    padding-top: 50px;
 }
 
 .resume__photo {
     border-radius: 50%;
-    justify-self: end;
-    width: 25vw;
-    height: 25vw;
+    justify-self: center;
+    width: 50vw;
+    height: 50vw;
+}
+
+.resume__title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+    align-self: start;
+    padding-top: 0.5em;
+}
+
+.resume__text {
+    font-size: 16px;
+    line-height: 25px;
+    text-align: center;
+    margin-bottom: 35px;
 }
 
 .resume__link {
@@ -49,106 +56,99 @@ p {
     text-align: center;
     color: white;
     background-color: rgba(255, 100, 100, 1);
+    line-height: 100%;
     width: 208px;
-    padding: 10px 0;
+    padding: 10px 10px;
     border-radius: 2px;
+    text-decoration: none;
 }
 /*-------------------------Посты-------------------------*/
 .post {
-    display: flex;
-    flex-flow: row wrap;
-    justify-content: space-between;
-    padding: 0px;
     margin-top: 5em;
-    margin-right: 0%;
+    text-align: center;
     background-color: rgb(235, 255, 255);
+    padding-bottom: 50px;
 }
 
 .post__title {
-    align-self: center;
-    font-size: 1.3em;
-    padding-left: 15%;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 60px;
 }
 
 .post__all {
-    align-self: center;
     font-size: 1em;
     color: rgb(1, 150, 255);
-    padding-right: 15%;
+    padding-right: 10px;
 }
 
 .post__container {
     display: flex;
-    flex-flow: row wrap;
-    justify-content: space-between;
-    gap: 2%;
-    padding-bottom: 2.5em;
-    margin-top: 0;
-    margin-right: 0;
+    flex-flow: column wrap;
+    gap: 25px;
     background-color: rgb(235, 255, 255);
-    padding-left: 15%;
-    padding-right: 15%;
 }
 
 .post__container-list {
+    text-align: start;
     padding: 4%;
-    width: 40%;
     border-radius: 3px;
     background-color: white;
 }
 
 .post__container-text {
-    font-size: 2em;
-    font-weight: 600;
+    font-size: 22px;
+    font-weight: 700;
     line-height: 1em;
 }
 
 .post__container-date {
-    font-size: 1.1em;
-    padding-left: 1em;
+    font-size: 16px;
     padding-right: 1em;
+}
+
+.post__container-type {
+    font-size: 16px;
+    padding-left: 1em;
 }
 /*-------------------------Работы-------------------------*/
 
 
 .works__title {
-    font-size: 1.8em;
-    font-weight: 600;
-    padding: 0 15%;
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
 }
 
 .works__container {
     display: flex;
-    flex-flow: row nowrap;
-    justify-content: start;
-    align-items: center;
-    gap: 3%;
-    margin: 0px 15%;
+    flex-flow: column nowrap;
     border-bottom: 1px solid rgb(217, 217, 217);
     
 }
 
 .works__container-image {
-    width: 300px;
-    height: 200px;
+    width: 100%;
+    height: 100%;
     border-radius: 5px;
 }
 
 .works__container-name {
-    font-size: 30px;
+    font-size: 24px;
     font-weight: 700;
     color: rgba(33, 36, 61, 1);
+    text-align: left;
 }
 
 
 .works__container-text {
-    font-size: 20px;
+    font-size: 16px;
     color: rgb(124, 127, 148);
 }
 
 .works__container-date {
     color: white;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 900;
     border-radius: 1em;
     background-color: rgb(28, 18, 84);
@@ -171,5 +171,10 @@ p {
     width: 30px;
     height: 30px;
     margin-bottom: 10px;
-    margin: 0 25px;
+    margin: 0 15px;
+}
+
+.footer__text {
+    font-size: 14px;
+    font-weight: 400;
 }
