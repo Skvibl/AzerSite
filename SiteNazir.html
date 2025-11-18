@@ -2,12 +2,11 @@
 <html lang="ru">
 
 <head>
+    <title>Пожертвования беженцам из Азербайджана</title>
     <meta charset="utf-8">
     <meta name="keywords" content="гений, азербайджанинец, Skvibl">
     <meta name="description" content="Страница самого классного специалиста по ничего не деланью">
-    <title>Пожертвования беженцам из Азербайджана</title>
-    <link rel="stylesheet" href="./normalize.css">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="style/index.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap">
@@ -15,8 +14,11 @@
 
 <body>
     <header>
-        <nav class="navigation ">
-            <a><img class="navigation__burger" src="./image/menu.svg"/></a>
+        <nav class="navigation">
+            <a><img class="navigation__burger" src="./image/general/menu.svg"/></a>
+            <a class="navigation__link">Works</a>
+            <a class="navigation__link">Blog</a>
+            <a class="navigation__link">Contact</a>
         </nav>
     </header>
 
@@ -29,6 +31,7 @@
         </section>
         <section class="post container">
             <p class="post__title">Recent posts</p>
+            <p class="post__all">View all</p>
             <div class="post__container">
                 <div class="post__container-list">
                     <p class="post__container-text">Making moonshine from scratch</p>
@@ -46,7 +49,7 @@
             <p class="works__title">Featured works</p>
             <div class="works__container">
                 <div>
-                    <img class="works__container-image" src="image/pivo.jpg"/>
+                    <img class="works__container-image" src="./image/content/pivo.jpg"/>
                 </div>
                 <div>
                     <h2 class="works__container-name">Beer</h2>
@@ -54,10 +57,9 @@
                     <p>Beer is a low-alcohol beverage produced by the alcoholic fermentation of malt wort (usually barley) using brewer's yeast, and the addition of hops for flavor and aroma. Depending on the recipe and additives, there are many different types of beer. According to Russian law, beer consists of malt, hops, and water, while the content of other ingredients (such as sugar) must not exceed 2%.</p>
                 </div>
             </div>
-            <!--
-            <div class="works__container">
+            <div class="works__container works__hidden">
                 <div>
-                    <img class="works__container-image" src="image/calvados.jpg"/>
+                    <img class="works__container-image" src="./image/content/calvados.jpg"/>
                 </div>
                 <div>
                     <h2 class="works__container-name">Calvados</h2>
@@ -65,25 +67,25 @@
                     <p>Calvados is a spirit (fruit brandy) produced in the Normandy region of France by distilling apple and pear cider. After distillation, the drink is aged in oak barrels, imparting a rich apple aroma and complex flavor. The quality of Calvados is strictly regulated by French law, which defines the fruit varieties, production methods and aging time.</p>
                 </div>
             </div>
-            <div class="works__container">
+            <div class="works__container works__hidden">
                 <div>
-                    <img class="works__container-image" src="image/vodka.jpg"/>
+                    <img class="works__container-image" src="./image/content/vodka.jpg"/>
                 </div>
                 <div>
                     <h2 class="works__container-name">Vodka</h2>
                     <p class="works__container-text"><span class="works__container-date">2018</span>Red and White</p>
                     <p>Vodka is a strong alcoholic drink, a colorless water-alcohol solution obtained by mixing rectified ethyl alcohol with prepared water. To achieve a neutral taste and aroma, the drink undergoes multiple distillations and filtration (often using activated carbon).</p>
                 </div>
-            </div>-->
+            </div>
         </section>
     </main>
 
     <footer class="footer container">
         <div>
-            <img class="footer__image" src="image/facebook.png"/>
-            <img class="footer__image" src="image/instagram.png"/>
-            <img class="footer__image" src="image/twitter.png"/>
-            <img class="footer__image" src="image/in.png"/>
+            <img class="footer__image" src="./image/general/facebook.svg"/>
+            <img class="footer__image" src="./image/general/instagram.svg"/>
+            <img class="footer__image" src="./image/general/twitter.svg"/>
+            <img class="footer__image" src="./image/general/linkedin.svg"/>
         </div>
         <p class="footer__text">Copyright &#9400;2020 All right reserved</p>
     </footer>

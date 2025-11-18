@@ -1,0 +1,28 @@
+﻿/*-----------------Блок с общими классами-----------------*/
+
+
+
+/*   body   */
+
+body {
+    font-family: "Heebo", sans-serif;
+    font-style: normal;
+    min-width: 360px;
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+
+
+/*   container   */
+
+.container {
+    margin: 0 auto;
+    padding: 0 11px;
+}
+
+@media (width > 720px) {
+    .container {
+        padding: 0 10%;
+    }
+}

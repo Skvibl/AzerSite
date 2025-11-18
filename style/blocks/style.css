@@ -1,0 +1,336 @@
+﻿/*---------------------------Блок с Базовыми классами---------------------------*/
+body {
+    font-family: "Heebo", sans-serif;
+    font-style: normal;
+    min-width: 360px;
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 11px;
+}
+
+/*---@media Запросы для базы---*/
+@media (width > 720px) {
+    .container {
+        padding: 0 10%;
+    }
+}
+
+
+
+/*--------------------------Блок с Навигацией--------------------------*/
+.navigation {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: right;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.navigation__burger {
+    width: 30px;
+    height: 18px;
+    padding-top: 20px;
+}
+
+.navigation__link {
+    display: none;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+    margin: 27px 10px 0 20px;
+}
+
+/*---@media Запросы для Навигации---*/
+@media (width > 720px) {
+    .navigation__burger {
+        display: none;
+    }
+
+    .navigation__link {
+        display: inline;
+    }
+}
+
+
+
+/*-------------------------Блок с Приветствием-------------------------*/
+.resume {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.resume__photo {
+    width: 50%;
+    height: 80%;
+    border-radius: 50%;
+}
+
+.resume__title {
+    order: -1;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+    padding-top: 0.5em;
+}
+
+.resume__text {
+    font-size: 16px;
+    line-height: 25px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.resume__link {
+    order: 1;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+    width: 208px;
+    border-radius: 2px;
+    color: white;
+    background-color: rgba(255, 100, 100, 1);
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 10px;
+}
+
+/*---@media Запросы для Приветствия---*/
+@media (width > 720px) {
+    .resume {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: 20em 2.5em;
+        padding-top: 150px;
+    }
+
+    .resume__title {
+        justify-self: left;
+        font-size: 44px;
+        line-height: 60px;
+        text-align: left;
+    }
+
+    .resume__photo {
+        justify-self: right;
+        width: 17em;
+        height: 17em;
+        margin-left: 150px;
+    }
+
+    .resume__text {
+        display: none;
+    }
+}
+
+
+
+/*-------------------------Блок с Постами-------------------------*/
+.post {
+    background-color: rgb(235, 255, 255);
+    text-align: center;
+    padding-bottom: 50px;
+    margin-top: 5em;
+}
+
+.post__title {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 60px;
+    padding-top: 15px;
+}
+
+.post__all {
+    display: none;
+    font-size: 1em;
+    color: rgb(1, 150, 255);
+    padding-right: 10px;
+}
+
+.post__container {
+    display: flex;
+    flex-flow: column wrap;
+    gap: 25px;
+    background-color: rgb(235, 255, 255);
+}
+
+.post__container-list {
+    border-radius: 3px;
+    background-color: white;
+    text-align: start;
+    padding: 4%;
+}
+
+.post__container-text {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1em;
+}
+
+.post__container-date {
+    font-size: 16px;
+    padding-right: 1em;
+}
+
+.post__container-type {
+    font-size: 16px;
+    padding-left: 1em;
+}
+
+/*---@media Запросы для Постов---*/
+@media (width > 720px) {
+    .post {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .post__title {
+        font-size: 22px;
+    }
+
+    .post__all {
+        display: inline;
+    }
+
+    .post__container {
+        display: flex;
+        flex-flow: row nowrap;
+    }
+
+    .post__container-list {
+        flex-basis: 50%;
+    }
+
+    .post__container-text {
+        font-size: 26px;
+    }
+
+    .post__container-date, .post__container-type {
+        font-size: 18px;
+    }
+}
+
+
+
+/*-------------------------Блок с Работами-------------------------*/
+.works {
+    padding: 0 18px;
+}
+
+.works__title {
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.works__container {
+    display: flex;
+    flex-flow: column nowrap;
+    border-bottom: 1px solid rgb(217, 217, 217);
+}
+
+.works__container-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.works__container-name {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+    color: rgba(33, 36, 61, 1);
+    text-align: left;
+}
+
+.works__container-text {
+    font-size: 16px;
+    color: rgb(124, 127, 148);
+}
+
+.works__container-date {
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 1em;
+    color: white;
+    background-color: rgb(28, 18, 84);
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    margin-right: 20px;
+}
+
+.works__hidden {
+    display: none;
+}
+
+/*---@media Запросы для блока Работ---*/
+@media (width > 720px) {
+    .works {
+        padding: 0 10%;
+    }
+
+    .works__hidden {
+        display: inline;
+        padding-top: 20px;
+    }
+
+    .works__title {
+        font-size: 28px;
+        font-weight: 800;
+        text-align: left;
+    }
+
+    .works__container {
+        display: flex;
+        flex-flow: row nowrap;
+        gap: 3%;
+        margin-top: 20px;
+    }
+
+    .works__container-image {
+        width: 300px;
+        height: 200px;
+    }
+
+    .works__container-name {
+        font-size: 30px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    .works__container-text {
+        font-size: 20px;
+    }
+
+    .works__container-date {
+        font-size: 18px;
+    }
+}
+
+
+
+/*-------------------------Подвал-------------------------*/
+.footer {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    height: 182px;
+    margin-top: 100px;
+}
+
+.footer__image {
+    width: 30px;
+    height: 30px;
+    margin: 0 15px 0px 15px;
+}
+
+.footer__text {
+    font-size: 14px;
+    font-weight: 400;
+}

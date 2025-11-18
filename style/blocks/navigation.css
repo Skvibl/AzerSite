@@ -1,0 +1,47 @@
+﻿/*--------------------------Блок с Навигацией--------------------------*/
+
+
+
+/*   navigation   */
+
+.navigation {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: right;
+    height: 50px;
+    margin-right: 10px;
+}
+
+
+
+/*   navigation__burger   */
+
+.navigation__burger {
+    width: 30px;
+    height: 18px;
+    padding-top: 20px;
+}
+
+@media (width > 720px) {
+    .navigation__burger {
+        display: none;
+    }
+}
+
+
+
+/*   navigation__link   */
+
+.navigation__link {
+    display: none;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+    margin: 27px 10px 0 20px;
+}
+
+@media (width > 720px) {
+    .navigation__link {
+        display: inline;
+    }
+}
