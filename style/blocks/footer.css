@@ -2,7 +2,7 @@
 
 
 
-/*   footer   */
+/*   Footer   */
 
 .footer {
     display: flex;
@@ -15,7 +15,7 @@
 
 
 
-/*   footer__image   */
+/*   Icon   */
 
 .footer__image {
     width: 30px;
@@ -25,7 +25,7 @@
 
 
 
-/*   footer__text   */
+/*   Text   */
 
 .footer__text {
     font-size: 14px;

@@ -2,7 +2,7 @@
 
 
 
-/*   works   */
+/*   Works   */
 
 .works {
     padding: 0 18px;
@@ -16,7 +16,7 @@
 
 
 
-/*   works__title   */
+/*   Title   */
 
 .works__title {
     font-size: 18px;
@@ -34,7 +34,7 @@
 
 
 
-/*   works__container   */
+/*   Block Works   */
 
 .works__container {
     display: flex;
@@ -52,7 +52,7 @@
 }
 
 
-/*   works__hidden   */
+/*   Hidden Works   */
 
 .works__hidden {
     display: none;
@@ -68,7 +68,7 @@
 
 
 
-/*   works__container-image   */
+/*   Works Image   */
 
 .works__container-image {
     width: 100%;
@@ -85,7 +85,7 @@
 
 
 
-/*   works__container-name   */
+/*   Works Name   */
 
 .works__container-name {
     font-size: 24px;
@@ -105,7 +105,7 @@
 
 
 
-/*   works__container-text   */
+/*   Works Text   */
 
 .works__container-text {
     font-size: 16px;
@@ -120,7 +120,7 @@
 
 
 
-/*   works__container-date   */
+/*   Works Date   */
 
     .works__container-date {
         font-size: 16px;

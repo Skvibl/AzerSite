@@ -1,10 +1,10 @@
-﻿/*--------------------------Блок с Навигацией--------------------------*/
+﻿/*--------------------------Блок с Меню--------------------------*/
 
 
 
-/*   navigation   */
+/*   Menu   */
 
-.navigation {
+.menu {
     display: flex;
     flex-flow: row nowrap;
     justify-content: right;
@@ -14,26 +14,70 @@
 
 
 
-/*   navigation__burger   */
+/*   Button   */
 
-.navigation__burger {
-    width: 30px;
-    height: 18px;
-    padding-top: 20px;
+.menu__button {
+    display: block;
+    border: 0;
+    background-color: transparent;
+    z-index: 2;
 }
 
 @media (width > 720px) {
-    .navigation__burger {
+    .menu__button {
         display: none;
     }
 }
 
 
 
-/*   navigation__link   */
+/*   Icon   */
 
-.navigation__link {
+.menu__icon {
+    width: 30px;
+    height: 30px;
+    padding-top: 20px;
+}
+
+.menu__icon-burger {
+    display: block;
+}
+
+.menu__icon-cross {
     display: none;
+}
+
+
+
+/*   Menu List   */
+.menu__list {
+    padding-top: 27px;
+}
+
+@media (width <= 720px) {
+    .menu__list {
+        display: flex;
+        flex-flow: column nowrap;
+        z-index: 1;
+        position: absolute;
+        background-color: white;
+        width: 12em;
+        height: 12em;
+        border-radius: 2px;
+        border: 1px solid black;
+        margin-top: 15px;
+        box-shadow: 0 77vh 0 720px rgb(235 255 255 / 0.5);
+    }
+
+    .menu__list-hidden {
+        display: none;
+    }
+}
+
+
+/*   Menu Links   */
+
+.menu__link {
     font-size: 20px;
     font-weight: 500;
     line-height: 100%;
@@ -41,7 +85,7 @@
 }
 
 @media (width > 720px) {
-    .navigation__link {
+    .menu__link {
         display: inline;
     }
 }

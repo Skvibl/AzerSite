@@ -14,17 +14,21 @@
 
 <body>
     <header>
-        <nav class="navigation">
-            <a><img class="navigation__burger" src="./image/general/menu.svg"/></a>
-            <a class="navigation__link">Works</a>
-            <a class="navigation__link">Blog</a>
-            <a class="navigation__link">Contact</a>
+        <nav class="menu">
+            <div class="menu__list menu__list-hidden" id="menu__list">
+                <a class="menu__link">Works</a>
+                <a class="menu__link">Blog</a>
+                <a class="menu__link">Contact</a>
+            </div>
+            <button class="menu__button" id="button">
+                <img class="menu__icon" src="image/general/menu.svg" alt="Кнопка выпадающего меню"/>
+            </button>
         </nav>
     </header>
 
     <main>
         <section class="resume container">
-            <img class="resume__photo" src="photo.jpg" alt="Моё фото" />
+            <img class="resume__photo" src="image/content/photo.jpg" alt="Моё фото" />
             <h1 class="resume__title">Hi, I am Nazir, <br>Creative Alcoholik</h1>
             <p class="resume__text">I'm a great website builder, I have lots of recommendations, and I'm generally handsome. Please hire me.</p>
             <a class="resume__link" href="./photo.jpg" download>Download Resume</a>
@@ -89,5 +93,18 @@
         </div>
         <p class="footer__text">Copyright &#9400;2020 All right reserved</p>
     </footer>
+
+    <script>
+        const button = document.querySelector('#button');
+        const menu = document.querySelector('#menu__list');
+
+        button.addEventListener('click', () => {
+            if (menu.classList.contains('menu__list-hidden') == true) {
+                menu.classList.remove('menu__list-hidden');
+            } else {
+                menu.classList.add('menu__list-hidden');
+            }
+        } )
+    </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 
 
-/*   resume   */
+/*   Block Resume   */
 
 .resume {
     text-align: center;
@@ -20,7 +20,7 @@
 
 
 
-/*   resume__photo   */
+/*   Photo   */
 
 .resume__photo {
     width: 50%;
@@ -39,7 +39,7 @@
 
 
 
-/*   resume__title   */
+/*   Title   */
 
 .resume__title {
     order: -1;
@@ -60,7 +60,7 @@
 
 
 
-/*   resume__text   */
+/*   Text   */
 
 .resume__text {
     font-size: 16px;
@@ -77,7 +77,7 @@
 
 
 
-/*   resume__link   */
+/*   Button   */
 
 .resume__link {
     order: 1;
