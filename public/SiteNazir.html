@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Пожертвования беженцам из Азербайджана</title>
+    <meta charset="utf-8">
+    <meta name="keywords" content="гений, азербайджанинец, Skvibl">
+    <meta name="description" content="Страница самого классного специалиста по ничего не деланью">
+    <link rel="stylesheet" href="style/connect.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap">
+</head>
+
+<body>
+    <header>
+        <nav class="menu">
+            <div class="menu__list menu__list-hidden" id="menu__list">
+                <a class="menu__link">Works</a>
+                <a class="menu__link">Blog</a>
+                <a class="menu__link">Contact</a>
+            </div>
+            <button class="menu__button" id="button">
+                <img class="menu__icon" src="image/general/menu.svg" alt="Кнопка выпадающего меню" />
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resume container">
+            <img class="resume__photo" src="image/content/photo.jpg" alt="Моё фото" />
+            <h1 class="resume__title">Hi, I am Nazir, <br>Creative Alcoholik</h1>
+            <p class="resume__text">I'm a great website builder, I have lots of recommendations, and I'm generally
+                handsome. Please hire me.</p>
+            <a class="resume__link" download href="image/content/photo.jpg">Download Resume</a>
+        </section>
+
+        <section class="post container">
+            <p class="post__title">Recent posts</p>
+            <p class="post__all">View all</p>
+            <div class="post__container">
+                <div class="post__container-list">
+                    <p class="post__container-text">Making moonshine from scratch</p>
+                    <p><span class="post__container-date">12 Feb 2020</span> | <span
+                            class="post__container-type">Design, Pattern</span></p>
+                    <p>Moonshine is a strong alcoholic drink made at home by distilling an alcohol-containing mass
+                        (mash) through homemade or factory-made stills, obtained as a result of fermentation of a sugar
+                        analogue, saccharified grains, vegetables, fruits or other products containing sugar and
+                        saccharified starchy substances.</p>
+                </div>
+                <div class="post__container-list">
+                    <p class="post__container-text">Creating yellow puddles behind garages</p>
+                    <p><span class="post__container-date">12 Feb 2020</span> | <span class="post__container-type">Figma,
+                            Icon Design</span></p>
+                    <p>Alcohol increases urine output and increases bladder tone. This occurs because alcohol disrupts
+                        the production of the hormone vasopressin. Vasopressin regulates fluid balance by increasing the
+                        absorption of water from food.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="works container">
+            <p class="works__title">Featured works</p>
+            <div id="works">
+
+            </div>
+            <!-- <div class="works__container">
+                <div>
+                    <img class="works__container-image" src="./image/content/pivo.jpg" />
+                </div>
+                <div>
+                    <h2 class="works__container-name">Beer</h2>
+                    <p class="works__container-text"><span class="works__container-date">2020</span> Pivnuha</p>
+                    <p>Beer is a low-alcohol beverage produced by the alcoholic fermentation of malt wort (usually
+                        barley) using brewer's yeast, and the addition of hops for flavor and aroma. Depending on the
+                        recipe and additives, there are many different types of beer. According to Russian law, beer
+                        consists of malt, hops, and water, while the content of other ingredients (such as sugar) must
+                        not exceed 2%.</p>
+                </div>
+            </div>
+            <div class="works__container works__hidden">
+                <div>
+                    <img class="works__container-image" src="./image/content/calvados.jpg" />
+                </div>
+                <div>
+                    <h2 class="works__container-name">Calvados</h2>
+                    <p class="works__container-text"><span class="works__container-date">2018</span>Dom Andreya</p>
+                    <p>Calvados is a spirit (fruit brandy) produced in the Normandy region of France by distilling apple
+                        and pear cider. After distillation, the drink is aged in oak barrels, imparting a rich apple
+                        aroma and complex flavor. The quality of Calvados is strictly regulated by French law, which
+                        defines the fruit varieties, production methods and aging time.</p>
+                </div>
+            </div>
+            <div class="works__container works__hidden">
+                <div>
+                    <img class="works__container-image" src="./image/content/vodka.jpg" />
+                </div>
+                <div>
+                    <h2 class="works__container-name">Vodka</h2>
+                    <p class="works__container-text"><span class="works__container-date">2018</span>Red and White</p>
+                    <p>Vodka is a strong alcoholic drink, a colorless water-alcohol solution obtained by mixing
+                        rectified ethyl alcohol with prepared water. To achieve a neutral taste and aroma, the drink
+                        undergoes multiple distillations and filtration (often using activated carbon).</p>
+                </div>
+            </div> -->
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <div>
+            <img class="footer__image" src="./image/general/facebook.svg" />
+            <img class="footer__image" src="./image/general/instagram.svg" />
+            <img class="footer__image" src="./image/general/twitter.svg" />
+            <img class="footer__image" src="./image/general/linkedin.svg" />
+        </div>
+        <p class="footer__text">Copyright &#9400;2020 All right reserved</p>
+    </footer>
+
+    <script>
+        let button = document.querySelector('#button');
+        let menu = document.querySelector('#menu__list');
+
+        button.onclick = function () {
+            menu.classList.toggle('menu__list-hidden');
+        };
+
+        let data = [{
+            title: "Beer",
+            year: "2020",
+            type: "Pivnuha",
+            description: "Beer is a low-alcohol beverage produced by the alcoholic fermentation of malt wort (usually barley) using brewer's yeast, and the addition of hops for flavor and aroma. Depending on the recipe and additives, there are many different types of beer. According to Russian law, beer consists of malt, hops, and water, while the content of other ingredients (such as sugar) must not exceed 2%.",
+            image: "./image/content/pivo.jpg",
+        }, {
+            title: "Calvados",
+            year: "2018",
+            type: "Dom Andreya",
+            description: "Calvados is a spirit (fruit brandy) produced in the Normandy region of France by distilling apple and pear cider.After distillation, the drink is aged in oak barrels, imparting a rich apple aroma and complex flavor.The quality of Calvados is strictly regulated by French law, which defines the fruit varieties, production methods and aging time.",
+            image: "./image/content/calvados.jpg",
+        }, {
+            title: "Vodka",
+            year: "2018",
+            type: "Red and White",
+            description: "Vodka is a strong alcoholic drink, a colorless water-alcohol solution obtained by mixing rectified ethyl alcohol with prepared water.To achieve a neutral taste and aroma, the drink undergoes multiple distillations and filtration(often using activated carbon).",
+            image: "./image/content/vodka.jpg",
+        }];
+
+        const template = `<div class="works__container">
+                <div>
+                    <img class="works__container-image" src="{{image}}"/>
+                </div>
+                <div>
+                    <h2 class="works__container-name">{{title}}</h2>
+                    <p class="works__container-text"><span class="works__container-date">{{year}}</span>{{type}}</p>
+                    <p>{{description}}</p>
+                </div>
+            </div>`;
+        
+        const works = document.querySelector('#works');
+        
+        data.forEach(work => {
+            const html = template 
+            .replace('{{title}}', work.title)
+            .replace('{{year}}', work.year)
+            .replace('{{type}}', work.type)
+            .replace('{{description}}', work.description)
+            .replace('{{image}}', work.image);
+
+            works.insertAdjacentHTML("beforeend", html);
+        });
+
+    </script>
+</body>
+
+</html>

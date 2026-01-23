@@ -1,0 +1,8 @@
+/*---Global---*/
+/*---Blocks---*/
+
+@import 'blocks/[1]navigation.css';
+@import 'blocks/[2]about.css';
+@import 'blocks/[3]posts.css';
+@import 'blocks/[4]works.css';
+@import 'blocks/[5]footer.css';

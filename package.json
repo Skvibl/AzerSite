@@ -1,0 +1,24 @@
+{
+  "name": "nazirsite",
+  "version": "1.0.0",
+  "description": "My site",
+  "homepage": "https://github.com/Skvibl/MyFirstSite#readme",
+  "bugs": {
+    "url": "https://github.com/Skvibl/MyFirstSite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Skvibl/MyFirstSite.git"
+  },
+  "license": "ISC",
+  "author": "Nazir Gasimov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.1.0"
+  }
+}

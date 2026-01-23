@@ -1,0 +1,103 @@
+﻿/*   Posts   */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Heebo", sans-serif;
+    font-style: normal;
+}
+
+.container {
+    margin: 0 auto;
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.posts {
+    background-color: rgb(235, 255, 255);
+    text-align: center;
+    padding-bottom: 50px;
+    padding-top: 20px;
+}
+
+.posts__title {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.posts__view-all {
+    display: none;
+    font-size: 16px;
+    color: rgb(1, 150, 255);
+}
+
+.posts__list-item {
+    border-radius: 3px;
+    background-color: white;
+    text-align: start;
+    padding: 4%;
+    margin-top: 20px;
+}
+
+.posts__list-item-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+.posts__list-item-date {
+    font-size: 16px;
+    padding-right: 15px;
+    border-right: 1px solid black;
+}
+
+.posts__list-item-type {
+    font-size: 16px;
+    padding-left: 14px;
+}
+
+.posts__list-item-text {
+    line-height: 150%;
+    padding-top: 19px;
+
+}
+
+
+
+/*   Desktop Version   */
+
+@media (width > 576px) {
+
+    .container {
+        margin: 0 auto;
+        width: 100%;
+        padding-left: 148px;
+        padding-right: 148px;
+        max-width: 1400px;
+    }
+
+    .posts__content {
+        display: flex;
+        flex-flow: row wrap;
+        gap: 2%;
+    }
+
+    .posts__title {
+        font-size: 22px;
+        width: 48%;
+        text-align: left;
+    }
+
+    .posts__view-all {
+        display: inline;
+        width: 48%;
+        text-align: right;
+    }
+
+    .posts__list-item {
+        width: 48%;
+    }
+}
